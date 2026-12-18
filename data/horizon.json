@@ -1,48 +1,31 @@
 {
-  "_readme": "Planned hobby topics. No dates. Add an object to topics, then run node scripts/render-lists.mjs. related is an optional site path (no leading slash) to a guide that already exists. Do not link a page that is not in the repository.",
+  "_readme": "Planned golf-simulator topics. No dates. Add an object to topics, then run node scripts/render-lists.mjs. related is an optional site path (no leading slash) to a guide that already exists.",
   "topics": [
     {
-      "id": "fishing-variants",
-      "title": "Fishing variants",
-      "dek": "Fly casting, kayak fishing, and ice fishing, after the bank outfit in the fishing guide feels familiar.",
-      "related": "hobbies/fishing-and-grilling/#fishing"
+      "id": "overhead-monitors",
+      "title": "Overhead and ceiling-mounted monitors",
+      "dek": "Units that hang above the ball instead of sitting beside it, for bays where floor space in front of the screen is tight.",
+      "related": "guides/launch-monitors/"
     },
     {
-      "id": "cycling",
-      "title": "Cycling",
-      "dek": "A first road or hybrid bike, a fit that does not hurt, and the kit that belongs on every ride."
+      "id": "sim-software",
+      "title": "Simulator software",
+      "dek": "Course libraries and practice ranges that sit on top of the launch monitor, including which ones are a separate subscription."
     },
     {
-      "id": "home-brewing",
-      "title": "Home brewing",
-      "dek": "Extract kits on a kitchen stove, before anyone buys a kegerator."
+      "id": "indoor-putting",
+      "title": "Indoor putting",
+      "dek": "A putting turf and a way to read a green when the full swing does not fit in the room."
     },
     {
-      "id": "grilling-upgrades",
-      "title": "Grilling upgrades",
-      "dek": "A smoker, a gas grill, or a pizza setup once the kettle and a thermometer are already in use.",
-      "related": "hobbies/fishing-and-grilling/#grilling"
+      "id": "golf-watches",
+      "title": "Golf watches and rangefinders",
+      "dek": "On-course tech for the rounds between simulator sessions. Not a substitute for a launch monitor."
     },
     {
-      "id": "photography",
-      "title": "Photography",
-      "dek": "One camera body, one lens, and the habit of finishing a card before buying a second body."
-    },
-    {
-      "id": "rc",
-      "title": "Radio control",
-      "dek": "Cars, planes, and boats: a ready-to-run model, a charger, and a place to crash that is not a street."
-    },
-    {
-      "id": "watches",
-      "title": "Watches",
-      "dek": "Mechanical watches as a hobby of reading a movement, not a drawer of unworn cases."
-    },
-    {
-      "id": "printed-projects",
-      "title": "3D-printed projects",
-      "dek": "Useful prints after the first successful part: clips, jigs, and figures, on the printer you already run.",
-      "related": "hobbies/electronics-and-3d-printing/#printing"
+      "id": "swing-cameras",
+      "title": "Swing cameras",
+      "dek": "A camera aimed at the swing, separate from the launch monitor’s ball data, for people who want to see the motion."
     }
   ]
 }

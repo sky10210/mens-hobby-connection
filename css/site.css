@@ -811,6 +811,23 @@ body:has(#budget-150-500:checked) [data-band="500-plus"] {
   max-width: 68ch;
 }
 
+.contact-list {
+  margin: 0 0 1.25rem;
+}
+
+.contact-list dt {
+  margin-top: 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.contact-list dd {
+  margin: 0.15rem 0 0;
+}
+
 body:has(#notes-questions:checked) .note-group:not([data-type="question"]),
 body:has(#notes-advice:checked) .note-group:not([data-type="advice"]),
 body:has(#notes-mistakes:checked) .note-group:not([data-type="mistake"]) {

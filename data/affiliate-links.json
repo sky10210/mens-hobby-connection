@@ -167,7 +167,7 @@
       "retailer": "Garmin",
       "partner": "direct",
       "url": "https://www.garmin.com/en-US/p/695391/",
-      "budget": "500-plus"
+      "budget": "150-500"
     },
     "fish-combo": {
       "name": "Ugly Stik GX2 spinning combo",
@@ -238,6 +238,69 @@
       "partner": "direct",
       "url": "https://www.dickblick.com/items/vallejo-acrylic-model-paints-set-set-of-8-wargame-basic-set-18-ml/",
       "budget": "under-50"
+    },
+    "sim-mlm2pro": {
+      "name": "Rapsodo MLM2PRO",
+      "retailer": "Rapsodo",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://rapsodo.com/products/mlm2pro-mobile-launch-monitor-golf-simulator"
+    },
+    "sim-mevo": {
+      "name": "FlightScope Mevo+",
+      "retailer": "FlightScope",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://flightscope.com/products/mevo-plus"
+    },
+    "sim-stpro": {
+      "name": "SkyTrak ST PRO",
+      "retailer": "SkyTrak",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://www.skytrakgolf.com/products/stpro"
+    },
+    "sim-stpro-package": {
+      "name": "SkyTrak ST PRO standard studio package",
+      "retailer": "SkyTrak",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://www.skytrakgolf.com/products/skytrak-st-pro-golf-simulator-standard-studio-package"
+    },
+    "sim-swingbay": {
+      "name": "SkyTrak ST PRO SwingBay package",
+      "retailer": "Rain or Shine Golf",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://rainorshinegolf.com/products/skytrak-st-pro-swingbay-golf-simulator-package"
+    },
+    "sim-carls": {
+      "name": "Carl's Place DIY enclosure kit with impact screen",
+      "retailer": "Carl's Place",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://shop.carlofet.com/diy-golf-simulator-enclosure-kit-with-impact-screen"
+    },
+    "sim-vanish": {
+      "name": "SportScreen Vanish retractable enclosure",
+      "retailer": "The SportScreen",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://thesportscreen.com/products/vanish-series-retractable-golf-enclosure"
+    },
+    "sim-benq": {
+      "name": "BenQ AK700ST short-throw golf projector",
+      "retailer": "BenQ",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://www.benq.com/en-us/projector/golf/ak700st.html"
+    },
+    "sim-mats": {
+      "name": "Carl's Place hitting mats",
+      "retailer": "Carl's Place",
+      "partner": "direct",
+      "budget": "150-500",
+      "url": "https://shop.carlofet.com/accessories/golf-hitting-mats"
     }
   }
 }

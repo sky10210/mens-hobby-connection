@@ -146,11 +146,10 @@ function pageShell({ title, description, canonicalPath, crumb, current, main }) 
       <div class="masthead-main">
         <a class="wordmark" href="../"><span class="mark" aria-hidden="true"></span>Men’s Hobby Connection</a>
         <nav class="site-nav" aria-label="Primary">
-          <a href="../hobbies/woodworking/">Woodworking</a>
-          <a href="../hobbies/electronics-and-3d-printing/">Electronics</a>
-          <a href="../hobbies/golf/">Golf</a>
-          <a href="../hobbies/fishing-and-grilling/">Fishing &amp; grill</a>
-          <a href="../hobbies/visual-art/">Drawing</a>
+          <a href="../guides/home-golf-simulator/">Simulators</a>
+          <a href="../guides/launch-monitors/">Monitors</a>
+          <a href="../guides/diy-golf-simulator/">DIY build</a>
+          <a href="../more-hobbies/">More hobbies</a>
           <a href="../horizon/"${currentAttr("horizon")}>Horizon</a>
           <a href="../community/"${currentAttr("community")}>Community</a>
           <a href="../about/">About</a>
@@ -174,8 +173,10 @@ function pageShell({ title, description, canonicalPath, crumb, current, main }) 
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="../">Home</a>
-        <a href="../disclosure/">Affiliate disclosure</a>
         <a href="../about/">About</a>
+        <a href="../contact/">Contact</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../disclosure/">Affiliate disclosure</a>
       </nav>
     </div>
   </footer>
@@ -209,7 +210,7 @@ const horizonPage = pageShell({
   main: `<article class="prose">
         <p class="kicker">Planned</p>
         <h1>On the horizon</h1>
-        <p class="deck">Topics lined up after the five guides. No date is attached to any of them.</p>
+        <p class="deck">Golf-sim topics lined up after the simulator guides. No date is attached to any of them.</p>
         <p>Each line is a guide that is not written yet. When a guide already exists, the line points at it.</p>
         <ol class="guide-index horizon-list">
 ${horizonItems("../", "")}

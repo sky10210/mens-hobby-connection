@@ -1,130 +1,101 @@
 {
-  "_readme": "Example community notes only. Every post and comment must have example: true. This static file is the data model a later WordPress comment store can mirror: topic, note_type (question, advice, mistake), body, and child comments. Votes are not stored here. See the README for the five-downvote review rule. Do not send mail from this site.",
+  "_readme": "Example community notes only. Every post and comment must have example: true. Votes are not stored here. See the README for the five-downvote review rule. Do not send mail from this site.",
   "topics": [
-    { "id": "woodworking", "name": "Woodworking", "guide": "hobbies/woodworking/" },
-    { "id": "electronics", "name": "Electronics and 3D printing", "guide": "hobbies/electronics-and-3d-printing/" },
-    { "id": "golf", "name": "Golf", "guide": "hobbies/golf/" },
-    { "id": "fishing", "name": "Fishing", "guide": "hobbies/fishing-and-grilling/#fishing" },
-    { "id": "grilling", "name": "Grilling", "guide": "hobbies/fishing-and-grilling/#grilling" },
-    { "id": "sketching", "name": "Sketching and miniatures", "guide": "hobbies/visual-art/" }
+    { "id": "sim-space", "name": "Space and safety", "guide": "guides/home-golf-simulator/" },
+    { "id": "monitors", "name": "Launch monitors", "guide": "guides/launch-monitors/" },
+    { "id": "diy", "name": "DIY builds", "guide": "guides/diy-golf-simulator/" },
+    { "id": "practice", "name": "Nets and practice", "guide": "guides/home-golf-simulator/#buy-first" }
   ],
   "posts": [
     {
-      "id": "ex-ww-q1",
+      "id": "ex-sim-q1",
       "type": "question",
-      "topic": "woodworking",
-      "title": "Can the first box skip the table saw?",
-      "body": "Example question. I have a drill, a square, and a circular saw. The guide says a table saw can wait. Is a plywood box still a fair first project?",
+      "topic": "sim-space",
+      "title": "Is a one-car garage deep enough for a driver?",
+      "body": "Example question. The ceiling clears a driver, but the back wall is close. Should I start with a net and irons, or is that room already a simulator?",
       "example": true,
       "comments": [
         {
-          "id": "ex-ww-q1-c1",
-          "body": "Example reply. Clamp a straight board as a fence and cut the plywood with the circular saw. Check the corner with the square before the glue sets.",
+          "id": "ex-sim-q1-c1",
+          "body": "Example reply. Measure the swing and the ball-flight distance the launch monitor’s manual asks for. If a driver cannot finish without hitting the door or the ceiling, the bay is an iron bay until the room changes.",
           "example": true
         }
       ]
     },
     {
-      "id": "ex-ww-m1",
+      "id": "ex-sim-m1",
       "type": "mistake",
-      "topic": "woodworking",
-      "title": "I sanded in the living room",
-      "body": "Example confession. The dust was in the sofa for a week. The sander belongs where a window and a mask already live.",
+      "topic": "sim-space",
+      "title": "I aimed the net at the garage door window",
+      "body": "Example confession. The first shank never reached the net. The window did. Containment includes the miss, not only the shot you meant.",
       "example": true,
       "comments": []
     },
     {
-      "id": "ex-el-a1",
-      "type": "advice",
-      "topic": "electronics",
-      "title": "Heat the pad, then feed the solder",
-      "body": "Example advice. Touch the iron to the pad and the lead together. Feed solder into that joint, not onto the iron, and stop after a second or two.",
-      "example": true,
-      "comments": []
-    },
-    {
-      "id": "ex-el-q1",
+      "id": "ex-mon-q1",
       "type": "question",
-      "topic": "electronics",
-      "title": "Should a first spool be lead-free?",
-      "body": "Example question. The guide says 63/37 is easier and lead-free is the avoid-lead choice. For one practice kit, which argument wins?",
+      "topic": "monitors",
+      "title": "Do I need marked balls for spin numbers?",
+      "body": "Example question. One monitor on the guide is described by its maker as using a marked ball for spin. Another sits beside the ball and does not mention that. Which limit matters indoors?",
       "example": true,
       "comments": [
         {
-          "id": "ex-el-q1-c1",
-          "body": "Example reply. If you want the easier joint, use leaded rosin-core and wash your hands. If you do not want lead on the bench, use the lead-free spool and give the joint a little more heat.",
+          "id": "ex-mon-q1-c1",
+          "body": "Example reply. Read the current ball requirement on the product page. If the unit wants a marked ball for spin, ordinary range balls will not give you that number. Space in front of the screen still matters for a radar unit either way.",
           "example": true
         }
       ]
     },
     {
-      "id": "ex-golf-m1",
-      "type": "mistake",
-      "topic": "golf",
-      "title": "I bought the launch monitor first",
-      "body": "Example confession. The numbers were precise and the swing was not. A lesson and a net would have told me more than a season of filmed shanks.",
-      "example": true,
-      "comments": []
-    },
-    {
-      "id": "ex-golf-a1",
+      "id": "ex-mon-a1",
       "type": "advice",
-      "topic": "golf",
-      "title": "Book the lesson before the new driver",
-      "body": "Example advice. Hit the range’s loaner clubs once with someone watching your grip. Then decide whether the boxed set’s shafts feel wrong.",
+      "topic": "monitors",
+      "title": "Price the membership before the box",
+      "body": "Example advice. Course play on several of these units is a subscription or a software package on top of the hardware. The product page is where that offer lives, and it changes.",
       "example": true,
       "comments": []
     },
     {
-      "id": "ex-fish-q1",
-      "type": "question",
-      "topic": "fishing",
-      "title": "Is a medium spinning combo enough for a pier?",
-      "body": "Example question. I fish from a freshwater pier, not a boat. The guide points at a medium spinning outfit around six and a half to seven feet. Is that the one to start with?",
-      "example": true,
-      "comments": []
-    },
-    {
-      "id": "ex-grill-m1",
+      "id": "ex-diy-m1",
       "type": "mistake",
-      "topic": "grilling",
-      "title": "The wire brush left a bristle",
-      "body": "Example confession. I found it on the grate, not in the food, and that was luck. A wooden scraper replaced the brush the same day.",
+      "topic": "diy",
+      "title": "The projector sat in the swing path",
+      "body": "Example confession. A short-throw lens was supposed to keep it behind me. I mounted it too far forward. The first wedge was the last day for that lens.",
       "example": true,
       "comments": []
     },
     {
-      "id": "ex-grill-a1",
+      "id": "ex-diy-a1",
       "type": "advice",
-      "topic": "grilling",
-      "title": "Pile the coals on one side",
-      "body": "Example advice. A two-zone fire gives you a hot side and a cooler side. Take the temperature in the meat. Color is a weak test, especially on chicken.",
+      "topic": "diy",
+      "title": "Buy the screen and the frame as a system",
+      "body": "Example advice. An impact screen without side protection is a target, not a bay. The enclosure, or a net that actually surrounds the ball, is the part that saves the drywall.",
       "example": true,
       "comments": []
     },
     {
-      "id": "ex-art-q1",
+      "id": "ex-net-a1",
+      "type": "advice",
+      "topic": "practice",
+      "title": "A net is not a simulator yet",
+      "body": "Example advice. Hit into something that can hold a ball before you buy a launch monitor. The numbers are more useful after the swing shows up twice.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-net-q1",
       "type": "question",
-      "topic": "sketching",
-      "title": "Is the heavy sketchbook wasted on pen only?",
-      "body": "Example question. I am not using watercolor yet. The guide says a lighter book is enough for pencil and ink. Should I still carry the Beta?",
+      "topic": "practice",
+      "title": "Will a thin mat on concrete bother my wrists?",
+      "body": "Example question. The garage floor is concrete. I was going to put any turf over it. The guide is wary of that. What should I look for instead?",
       "example": true,
       "comments": [
         {
-          "id": "ex-art-q1-c1",
-          "body": "Example reply. Carry the book you will actually bring. If the wash is a maybe, the heavier paper is the one that survives it. If you know it will stay dry, take the lighter book.",
+          "id": "ex-net-q1-c1",
+          "body": "Example reply. Look for a mat with a real hitting strip or enough depth that the club can slide through. Carpet on concrete is how people pick up an elbow injury. The mat page on the DIY guide is the checklist.",
           "example": true
         }
       ]
-    },
-    {
-      "id": "ex-art-m1",
-      "type": "mistake",
-      "topic": "sketching",
-      "title": "I twisted the figure off the sprue",
-      "body": "Example confession. The sword snapped. Cutters, not fingers, and the primer still has to happen before the pretty colors.",
-      "example": true,
-      "comments": []
     }
   ]
 }

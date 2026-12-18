@@ -1,8 +1,8 @@
 # Men’s Hobby Connection
 
-A static gear-guide site for five hobbies: woodworking, DIY electronics and 3D printing, golf (including a home net and a later simulator), fishing and backyard grilling, and urban sketching with miniature painting.
+A static buyer’s guide for home and garage golf simulators: launch monitors, impact screens, enclosures, hitting mats, projectors, practice nets, and complete packages. Other hobby guides stay on the site under More hobbies.
 
-The first version is built to be found in search and to send readers to equipment. There are no accounts, memberships, or other checkouts. Product links are ordinary retailer and maker pages until you add affiliate tags.
+The site is built to be found in search and to send readers to equipment. There are no accounts, memberships, or other checkouts. Product links are ordinary retailer and maker pages until you add affiliate tags.
 
 Published for Skyler DiPasquale.
 
@@ -21,15 +21,18 @@ Open [http://127.0.0.1:8080/](http://127.0.0.1:8080/). Any static file server wo
 | Page | URL |
 | --- | --- |
 | Home | `/` |
-| Woodworking and the home shop | `/hobbies/woodworking/` |
-| DIY electronics and 3D printing | `/hobbies/electronics-and-3d-printing/` |
-| Golf, including home practice | `/hobbies/golf/` |
-| Fishing and backyard grilling | `/hobbies/fishing-and-grilling/` |
-| Urban sketching and miniature painting | `/hobbies/visual-art/` |
-| About | `/about/` |
-| Affiliate disclosure | `/disclosure/` |
+| Choose a simulator by the room | `/guides/home-golf-simulator/` |
+| Launch monitors | `/guides/launch-monitors/` |
+| DIY bays, screens, and packages | `/guides/diy-golf-simulator/` |
+| More hobbies | `/more-hobbies/` |
 | On the horizon | `/horizon/` |
 | Community notes | `/community/` |
+| About | `/about/` |
+| Contact | `/contact/` |
+| Privacy policy | `/privacy/` |
+| Affiliate disclosure | `/disclosure/` |
+
+The older guides (learning golf, woodworking, electronics, fishing and grilling, drawing) stay at `/hobbies/…`.
 
 Each hobby page has a short explanation, startup notes (space, skills, safety, and where the money goes without quoting prices), and starter gear. Shop links sit under the gear they belong to.
 
@@ -84,7 +87,7 @@ Each page has its own title and meta description, one `h1`, a canonical URL, and
 
 ## On the horizon
 
-Planned topics live in [`data/horizon.json`](data/horizon.json). There are no dates. To add one, append an object with `id`, `title`, and `dek`. `related` is optional and must be a path that already exists in this repository, such as `hobbies/fishing-and-grilling/#fishing`. Then run:
+Planned golf-simulator topics live in [`data/horizon.json`](data/horizon.json). There are no dates. To add one, append an object with `id`, `title`, and `dek`. `related` is optional and must be a path that already exists in this repository, such as `guides/launch-monitors/`. Then run:
 
 ```bash
 node scripts/render-lists.mjs
