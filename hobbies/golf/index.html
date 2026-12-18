@@ -67,6 +67,8 @@
           <a href="../golf/" aria-current="page">Golf</a>
           <a href="../fishing-and-grilling/">Fishing &amp; grill</a>
           <a href="../visual-art/">Drawing</a>
+          <a href="../../horizon/">Horizon</a>
+          <a href="../../community/">Community</a>
           <a href="../../about/">About</a>
         </nav>
       </div>
@@ -106,19 +108,38 @@
         <h3>Where the money goes</h3>
         <p>A boxed set of game-improvement clubs is one purchase that covers the bag. Building a bag club by club makes more sense after you know what fits you, and it usually means more decisions before you have played enough to have an opinion. A home simulator — mat, net or screen, and a launch monitor — is a later setup. A net alone is the piece that lets you practice. The launch monitor is the piece that turns practice into numbers, and some of those numbers sit behind an app subscription on top of the hardware.</p>
 
+                <fieldset class="budget-form">
+          <legend class="kicker">Estimated starting budget</legend>
+          <p class="budget-help">These are bands, not store prices. A choice highlights gear in that band or below. Higher bands stay on the page, dimmed. The control works without JavaScript.</p>
+          <div class="budget-options">
+            <label><input type="radio" name="budget" id="budget-all" value="all" checked> <span>Every band</span></label>
+            <label><input type="radio" name="budget" id="budget-under-50" value="under-50"> <span>Under $50</span></label>
+            <label><input type="radio" name="budget" id="budget-50-150" value="50-150"> <span>$50–$150</span></label>
+            <label><input type="radio" name="budget" id="budget-150-500" value="150-500"> <span>$150–$500</span></label>
+            <label><input type="radio" name="budget" id="budget-500-plus" value="500-plus"> <span>$500+</span></label>
+          </div>
+          <p class="budget-status" data-for="all">Showing every estimated band.</p>
+          <p class="budget-status" data-for="under-50">Highlighting estimates under $50. Higher bands stay listed, dimmed.</p>
+          <p class="budget-status" data-for="50-150">Highlighting estimates up to $150. Higher bands stay listed, dimmed.</p>
+          <p class="budget-status" data-for="150-500">Highlighting estimates up to $500. The $500+ band stays listed, dimmed.</p>
+          <p class="budget-status" data-for="500-plus">Showing every band, including estimates of $500 and up.</p>
+        </fieldset>
+
         <h2 id="gear">Starter gear</h2>
         <aside class="disclosure">
           <p><strong>Affiliate disclosure.</strong> Shop links go to retailer or maker pages and are marked for affiliate use. No tracking id is attached yet. If one is added later, a purchase may earn this site a commission. That does not change the price the retailer charges. This list is not a scored review, and this site does not publish prices or star ratings. <a href="../../disclosure/">Full disclosure</a>.</p>
         </aside>
         <ol class="gear">
-          <li>
+          <li data-band="150-500">
             <h3>A forgiving complete set</h3>
+            <p class="band-label">Estimated band: $150–$500</p>
             <p>Look for cavity-back irons, a driver with a large face, a hybrid or a fairway wood, a wedge, a putter, and a bag. That is a set you can take on a course. Game-improvement shapes are what you want while the swing is still moving around. If you have not been fitted, a regular flex is a reasonable off-the-rack start for many adult men; senior flex if the shaft feels like a utility pole, stiff if you already know you swing fast. Left-handed sets exist. Don’t learn the game with the wrong hand because the display model was right-handed.</p>
             <p>The Top Flite XL complete set is one current boxed set of that kind, sold with a driver through a putter and a stand bag. It is an example of the package, not a fitting. A teacher can tell you in one session if the shafts are wrong for you. Used cavity-back irons from a shop that lets you hit them are the other honest route once you know your length and flex.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.dickssportinggoods.com/p/top-flite-2026-xl-complete-set-26topugolftfxlcrlgede/26topugolftfxlcrlgede" data-product="golf-set" rel="sponsored nofollow noopener noreferrer" target="_blank">Top Flite 2026 XL complete set<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Dick’s Sporting Goods</span></p>
           </li>
-          <li>
+          <li data-band="under-50">
             <h3>A glove, tees, and a durable ball</h3>
+            <p class="band-label">Estimated band: Under $50</p>
             <p>A glove on the lead hand, snug, replaced when the palm goes smooth. Wooden or plastic tees, a handful, not a gimmick. For balls, a durable two-piece ball is the right thing to lose in the woods while you learn. The most expensive tour ball is a poor teacher and an expensive lake. Buy a dozen of something you will not mourn. This site is not picking a ball model. The shelf at the course will have several that say “distance” or “soft” on a two-piece construction, and any of those will do for the first season.</p>
           </li>
         </ol>
@@ -126,18 +147,21 @@
         <h2 id="at-home">Hitting at home</h2>
         <p>A net is a backstop. A simulator is a net or a screen, a mat that does not punish your wrists, a launch monitor, and software. Buy them in that order, and only if the room can contain a bad shot.</p>
         <ol class="gear">
-          <li>
+          <li data-band="150-500">
             <h3>A net that can take a full swing</h3>
+            <p class="band-label">Estimated band: $150–$500</p>
             <p>Measure the space before you measure the net. You need room to stand, room for the club, and room past the net for the shot you don’t catch. A freestanding net with a roof or a high back is harder to fly a ball over than a flat garden net. Stake it or weigh it so it does not walk away, and check the netting for holes before every session. Do not aim at a window, a street, or a neighbor’s yard on the theory that you will pure every iron.</p>
             <p>The Spornia SPG-7 is one freestanding net sold for full swings, with a target sheet and a return. Read the footprint on the product page and compare it to the room. A smaller or larger net in the same idea is fine if the dimensions fit and the netting is meant for real golf balls.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://spornia.com/products/spg-7-golf-practice-net" data-product="golf-net" rel="sponsored nofollow noopener noreferrer" target="_blank">Spornia SPG-7 golf practice net<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Spornia</span></p>
           </li>
-          <li>
+          <li data-band="50-150">
             <h3>A mat, if the floor is hard</h3>
+            <p class="band-label">Estimated band: $50–$150</p>
             <p>Concrete under a thin mat is how people hurt a wrist or an elbow. Look for a mat with a real hitting strip, or turf thick enough that the club can slide through the ball instead of bouncing into you. If you can only stand on concrete, the mat is part of the setup, not an accessory. This guide does not link a mat, because the right one depends on whether you are hitting indoors every day or taking a few swings in the yard. Skip any mat that feels like carpet on a sidewalk.</p>
           </li>
-          <li>
+          <li data-band="500-plus">
             <h3>A launch monitor, later</h3>
+            <p class="band-label">Estimated band: $500+</p>
             <p>Once you are hitting often enough that the net is in use, a portable launch monitor is what adds club speed, ball speed, and a guess at carry. The Garmin Approach R10 is one current radar unit that sits beside the ball and pairs with a phone. Garmin’s own page says some of the simulated-course features require a membership on top of the device. Budget for that if simulated courses are why you want it. You also need the space the unit asks for in front of the ball, which the manual spells out and a living room sometimes does not have.</p>
             <p>It is not the first purchase. A year of range balls and two lessons will teach you more than a monitor filming a swing you have not started to repeat.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.garmin.com/en-US/p/695391/" data-product="golf-monitor" rel="sponsored nofollow noopener noreferrer" target="_blank">Garmin Approach R10 launch monitor<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Garmin</span></p>
@@ -146,6 +170,8 @@
 
         <h2 id="later">What can wait</h2>
         <p>A fitted tour iron set, a rangefinder before you can hit the green, a second driver, and a projector. Play nine holes. Mark the ball. Leave the green the way you found it. The gadgets are more fun after the swing shows up twice in a row.</p>
+
+                <p><a href="../../community/#topic-golf">Example notes for golf</a> sit on the community page, labeled as samples.</p>
 
         <h2 id="related">Related guides</h2>
         <ul class="related">

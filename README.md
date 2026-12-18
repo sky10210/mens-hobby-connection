@@ -28,6 +28,8 @@ Open [http://127.0.0.1:8080/](http://127.0.0.1:8080/). Any static file server wo
 | Urban sketching and miniature painting | `/hobbies/visual-art/` |
 | About | `/about/` |
 | Affiliate disclosure | `/disclosure/` |
+| On the horizon | `/horizon/` |
+| Community notes | `/community/` |
 
 Each hobby page has a short explanation, startup notes (space, skills, safety, and where the money goes without quoting prices), and starter gear. Shop links sit under the gear they belong to.
 
@@ -79,6 +81,49 @@ A custom domain later means two edits: add a `CNAME` file, and replace `https://
 ## Search
 
 Each page has its own title and meta description, one `h1`, a canonical URL, and descriptive paths. Guides link to each other. Hobby pages include `Article`, `BreadcrumbList`, and `ItemList` structured data. The home page includes `WebSite` and an `ItemList` of the guides. `sitemap.xml` and `robots.txt` point at the GitHub Pages address above. The stylesheet and fonts are local, so the pages do not wait on a font service.
+
+## On the horizon
+
+Planned topics live in [`data/horizon.json`](data/horizon.json). There are no dates. To add one, append an object with `id`, `title`, and `dek`. `related` is optional and must be a path that already exists in this repository, such as `hobbies/fishing-and-grilling/#fishing`. Then run:
+
+```bash
+node scripts/render-lists.mjs
+```
+
+That rewrites the list on the home page and on `/horizon/`.
+
+## Estimated starting budget
+
+Gear and the five guides carry an estimated band: under $50, $50–$150, $150–$500, or $500+. These are bands, not store prices. The radio control on the home page and on each guide highlights items in the chosen band or below and dims the rest. It is a group of radio buttons styled with CSS, so it still works with JavaScript off in current browsers.
+
+A product’s band is the `budget` field in [`data/affiliate-links.json`](data/affiliate-links.json). After you change one, run:
+
+```bash
+node scripts/apply-budgets.mjs
+```
+
+Gear with no product link (a glove, a mat, terminal tackle) is mapped by its heading inside that same script.
+
+## Community notes
+
+`/community/` is a static sample of reader notes: questions, advice, and “don’t make my mistake,” grouped by hobby. Every post is marked example content. It is not a submission from a reader.
+
+[`data/community.json`](data/community.json) is the data model. Each post has `id`, `type` (`question`, `advice`, or `mistake`), `topic`, `title`, `body`, `example: true`, and `comments`. Rebuild the page with `node scripts/render-lists.mjs` after editing it. The script refuses a post that is not flagged as an example.
+
+Follow is a checkbox. JavaScript remembers it in `localStorage` under `mhc-follows`. With JavaScript off, the checkbox still toggles for that visit. It does not create an account.
+
+Upvote and downvote buttons change an example tally stored in `localStorage` under `mhc-votes`. One vote per note, in this browser. Nothing is sent anywhere. With JavaScript off, the buttons are visible and do not change the number.
+
+### Wiring this to WordPress later
+
+Import the static pages as usual. When comments should become real:
+
+- Store each note as a WordPress comment, or as a custom post type `community_note`, with meta `topic` and `note_type`.
+- Store child comments as comment replies.
+- Store votes as comment meta `up_count` and `down_count`, plus a record of who voted so a person cannot vote twice. A small REST endpoint or admin-ajax action can update those counts.
+- Follow can be user meta `followed_topics` once accounts exist. Until then the checkbox on this static page is only a local affordance.
+
+**Five downvotes.** When a vote update makes `down_count` reach 5, the WordPress handler should set that comment to “hold” for review and email the site owner (`admin_email`) with `wp_mail`, including the comment link. This repository does not send that mail. The static page never contacts the owner.
 
 ## Fonts
 

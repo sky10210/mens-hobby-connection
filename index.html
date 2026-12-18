@@ -85,6 +85,8 @@
           <a href="hobbies/golf/">Golf</a>
           <a href="hobbies/fishing-and-grilling/">Fishing &amp; grill</a>
           <a href="hobbies/visual-art/">Drawing</a>
+          <a href="horizon/">Horizon</a>
+          <a href="community/">Community</a>
           <a href="about/">About</a>
         </nav>
       </div>
@@ -114,53 +116,174 @@
           <h2 id="guides-heading">The guides</h2>
           <span>Start with one</span>
         </div>
+        <fieldset class="budget-form">
+          <legend class="kicker">Estimated starting budget</legend>
+          <p class="budget-help">These are bands, not store prices. A choice highlights guides and gear in that band or below. Higher bands stay on the page, dimmed. The control works without JavaScript.</p>
+          <div class="budget-options">
+            <label><input type="radio" name="budget" id="budget-all" value="all" checked> <span>Every band</span></label>
+            <label><input type="radio" name="budget" id="budget-under-50" value="under-50"> <span>Under $50</span></label>
+            <label><input type="radio" name="budget" id="budget-50-150" value="50-150"> <span>$50–$150</span></label>
+            <label><input type="radio" name="budget" id="budget-150-500" value="150-500"> <span>$150–$500</span></label>
+            <label><input type="radio" name="budget" id="budget-500-plus" value="500-plus"> <span>$500+</span></label>
+          </div>
+          <p class="budget-status" data-for="all">Showing every estimated band.</p>
+          <p class="budget-status" data-for="under-50">Highlighting estimates under $50. Higher bands stay listed, dimmed.</p>
+          <p class="budget-status" data-for="50-150">Highlighting estimates up to $150. Higher bands stay listed, dimmed.</p>
+          <p class="budget-status" data-for="150-500">Highlighting estimates up to $500. The $500+ band stays listed, dimmed.</p>
+          <p class="budget-status" data-for="500-plus">Showing every band, including estimates of $500 and up.</p>
+        </fieldset>
         <ol class="guide-index">
-          <li>
+          <li data-band="50-150">
             <a href="hobbies/woodworking/">
               <span class="num">01</span>
               <span>
                 <span class="title">Woodworking and the home shop</span>
                 <span class="dek">A corner of a garage, a square you trust, and a saw you understand. Safety, a first project, and the tools to buy before the accessories.</span>
+                <span class="est">Estimated start: $50–$150</span>
               </span>
             </a>
           </li>
-          <li>
+          <li data-band="50-150">
             <a href="hobbies/electronics-and-3d-printing/">
               <span class="num">02</span>
               <span>
                 <span class="title">DIY electronics and 3D printing</span>
                 <span class="dek">Low-voltage soldering on a desk, then a printer that handles PLA. What to practice first, and why mains power can wait.</span>
+                <span class="est">Estimated start: $50–$150</span>
               </span>
             </a>
           </li>
-          <li>
+          <li data-band="150-500">
             <a href="hobbies/golf/">
               <span class="num">03</span>
               <span>
                 <span class="title">Golf, including a place to hit balls at home</span>
                 <span class="dek">Lessons, a forgiving set of clubs, and the difference between a practice net and a simulator.</span>
+                <span class="est">Estimated start: $150–$500</span>
               </span>
             </a>
           </li>
-          <li>
+          <li data-band="50-150">
             <a href="hobbies/fishing-and-grilling/">
               <span class="num">04</span>
               <span>
                 <span class="title">Fishing and backyard grilling</span>
                 <span class="dek">A spinning outfit for the bank, a license from the state, and a kettle grill with a real thermometer.</span>
+                <span class="est">Estimated start: $50–$150</span>
               </span>
             </a>
           </li>
-          <li>
+          <li data-band="under-50">
             <a href="hobbies/visual-art/">
               <span class="num">05</span>
               <span>
                 <span class="title">Urban sketching and miniature painting</span>
                 <span class="dek">A sketchbook that fits in a jacket, and a few brushes that can finish a small figure.</span>
+                <span class="est">Estimated start: under $50</span>
               </span>
             </a>
           </li>
         </ol>
+      </section>
+
+      <section class="section" id="horizon" aria-labelledby="horizon-heading">
+        <div class="section-head">
+          <h2 id="horizon-heading">On the horizon</h2>
+          <a href="horizon/">Full list</a>
+        </div>
+        <p class="horizon-lead">Topics planned next. No date is set on any of them.</p>
+        <!-- horizon-list:start -->
+        <ol class="guide-index horizon-list">
+          <li id="fishing-variants">
+            <div class="horizon-row">
+              <span class="num">01</span>
+              <span>
+                <a class="horizon-title" href="horizon/#fishing-variants"><span class="title">Fishing variants</span></a>
+                <span class="dek">Fly casting, kayak fishing, and ice fishing, after the bank outfit in the fishing guide feels familiar.</span>
+                <span class="est">Planned. No date set.</span>
+                <a class="horizon-related" href="hobbies/fishing-and-grilling/#fishing">Related guide</a>
+              </span>
+            </div>
+          </li>
+          <li id="cycling">
+            <div class="horizon-row">
+              <span class="num">02</span>
+              <span>
+                <a class="horizon-title" href="horizon/#cycling"><span class="title">Cycling</span></a>
+                <span class="dek">A first road or hybrid bike, a fit that does not hurt, and the kit that belongs on every ride.</span>
+                <span class="est">Planned. No date set.</span>
+                
+              </span>
+            </div>
+          </li>
+          <li id="home-brewing">
+            <div class="horizon-row">
+              <span class="num">03</span>
+              <span>
+                <a class="horizon-title" href="horizon/#home-brewing"><span class="title">Home brewing</span></a>
+                <span class="dek">Extract kits on a kitchen stove, before anyone buys a kegerator.</span>
+                <span class="est">Planned. No date set.</span>
+                
+              </span>
+            </div>
+          </li>
+          <li id="grilling-upgrades">
+            <div class="horizon-row">
+              <span class="num">04</span>
+              <span>
+                <a class="horizon-title" href="horizon/#grilling-upgrades"><span class="title">Grilling upgrades</span></a>
+                <span class="dek">A smoker, a gas grill, or a pizza setup once the kettle and a thermometer are already in use.</span>
+                <span class="est">Planned. No date set.</span>
+                <a class="horizon-related" href="hobbies/fishing-and-grilling/#grilling">Related guide</a>
+              </span>
+            </div>
+          </li>
+          <li id="photography">
+            <div class="horizon-row">
+              <span class="num">05</span>
+              <span>
+                <a class="horizon-title" href="horizon/#photography"><span class="title">Photography</span></a>
+                <span class="dek">One camera body, one lens, and the habit of finishing a card before buying a second body.</span>
+                <span class="est">Planned. No date set.</span>
+                
+              </span>
+            </div>
+          </li>
+          <li id="rc">
+            <div class="horizon-row">
+              <span class="num">06</span>
+              <span>
+                <a class="horizon-title" href="horizon/#rc"><span class="title">Radio control</span></a>
+                <span class="dek">Cars, planes, and boats: a ready-to-run model, a charger, and a place to crash that is not a street.</span>
+                <span class="est">Planned. No date set.</span>
+                
+              </span>
+            </div>
+          </li>
+          <li id="watches">
+            <div class="horizon-row">
+              <span class="num">07</span>
+              <span>
+                <a class="horizon-title" href="horizon/#watches"><span class="title">Watches</span></a>
+                <span class="dek">Mechanical watches as a hobby of reading a movement, not a drawer of unworn cases.</span>
+                <span class="est">Planned. No date set.</span>
+                
+              </span>
+            </div>
+          </li>
+          <li id="printed-projects">
+            <div class="horizon-row">
+              <span class="num">08</span>
+              <span>
+                <a class="horizon-title" href="horizon/#printed-projects"><span class="title">3D-printed projects</span></a>
+                <span class="dek">Useful prints after the first successful part: clips, jigs, and figures, on the printer you already run.</span>
+                <span class="est">Planned. No date set.</span>
+                <a class="horizon-related" href="hobbies/electronics-and-3d-printing/#printing">Related guide</a>
+              </span>
+            </div>
+          </li>
+        </ol>
+        <!-- horizon-list:end -->
       </section>
 
       <section class="section" aria-labelledby="read-heading">
@@ -199,6 +322,8 @@
         <p class="colophon">Published by Skyler DiPasquale. Set in Source Serif and Source Sans. © <span data-year>2026</span></p>
       </div>
       <nav class="footer-links" aria-label="Footer">
+        <a href="horizon/">Horizon</a>
+        <a href="community/">Community</a>
         <a href="about/">About</a>
         <a href="disclosure/">Affiliate disclosure</a>
         <a href="#guides">All guides</a>

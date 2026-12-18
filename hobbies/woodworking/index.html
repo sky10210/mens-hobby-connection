@@ -74,6 +74,8 @@
           <a href="../golf/">Golf</a>
           <a href="../fishing-and-grilling/">Fishing &amp; grill</a>
           <a href="../visual-art/">Drawing</a>
+          <a href="../../horizon/">Horizon</a>
+          <a href="../../community/">Community</a>
           <a href="../../about/">About</a>
         </nav>
       </div>
@@ -123,60 +125,87 @@
         <h3 id="money">Where the money goes</h3>
         <p>The first shop spends its money on something to measure with, something to cut with, something to hold the wood, a drill, and the protection you will actually wear. A second sander, a biscuit joiner, and a wall of specialty clamps can wait until a project demands them. Hand tools cost less up front. Power tools move sheet goods faster and add the cost of blades, batteries, and hearing protection. Buy the blade and the battery that match the tool you own before you buy a second tool in the same family.</p>
 
+                <fieldset class="budget-form">
+          <legend class="kicker">Estimated starting budget</legend>
+          <p class="budget-help">These are bands, not store prices. A choice highlights gear in that band or below. Higher bands stay on the page, dimmed. The control works without JavaScript.</p>
+          <div class="budget-options">
+            <label><input type="radio" name="budget" id="budget-all" value="all" checked> <span>Every band</span></label>
+            <label><input type="radio" name="budget" id="budget-under-50" value="under-50"> <span>Under $50</span></label>
+            <label><input type="radio" name="budget" id="budget-50-150" value="50-150"> <span>$50–$150</span></label>
+            <label><input type="radio" name="budget" id="budget-150-500" value="150-500"> <span>$150–$500</span></label>
+            <label><input type="radio" name="budget" id="budget-500-plus" value="500-plus"> <span>$500+</span></label>
+          </div>
+          <p class="budget-status" data-for="all">Showing every estimated band.</p>
+          <p class="budget-status" data-for="under-50">Highlighting estimates under $50. Higher bands stay listed, dimmed.</p>
+          <p class="budget-status" data-for="50-150">Highlighting estimates up to $150. Higher bands stay listed, dimmed.</p>
+          <p class="budget-status" data-for="150-500">Highlighting estimates up to $500. The $500+ band stays listed, dimmed.</p>
+          <p class="budget-status" data-for="500-plus">Showing every band, including estimates of $500 and up.</p>
+        </fieldset>
+
         <h2 id="gear">Starter gear</h2>
         <p>Buy in roughly this order. The names below are examples of the kind of tool, with a page where you can see the current model. They are not a ranked test.</p>
         <aside class="disclosure">
           <p><strong>Affiliate disclosure.</strong> Shop links go to retailer or maker pages and are marked for affiliate use. No tracking id is attached yet. If one is added later, a purchase may earn this site a commission. That does not change the price the retailer charges. This list is not a scored review, and this site does not publish prices or star ratings. <a href="../../disclosure/">Full disclosure</a>.</p>
         </aside>
         <ol class="gear">
-          <li id="glasses">
+          <li id="glasses" data-band="under-50">
             <h3>Safety glasses</h3>
+            <p class="band-label">Estimated band: Under $50</p>
             <p>Clear glasses with side coverage, stamped as meeting the ANSI Z87.1 impact standard. They stay on for the drill as well as the saw. If you already wear prescription glasses, get a pair that fits over them or a pair made to your prescription. Fogged glasses get taken off, which defeats the point, so an anti-fog lens is worth having in a cold garage.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.amazon.com/dp/B00ODP9LLW" data-product="ww-glasses" rel="sponsored nofollow noopener noreferrer" target="_blank">3M SecureFit 400 safety glasses, clear anti-fog (SF401AF)<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Amazon</span></p>
           </li>
-          <li id="hearing">
+          <li id="hearing" data-band="50-150">
             <h3>Hearing protection</h3>
+            <p class="band-label">Estimated band: $50–$150</p>
             <p>Over-ear muffs, not earbuds with the volume up. Look for a noise reduction rating printed on the package, and a seal that still closes if you wear glasses. Electronic muffs let you hear a person talking and then close down on a loud tool. Plain passive muffs are simpler and often block more. Either belongs on the bench before the saw comes out of the box.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.homedepot.com/p/Howard-Leight-Impact-Sport-Sound-Management-Amplification-Electronic-Earmuffs-R-01526/203066876" data-product="ww-hearing" rel="sponsored nofollow noopener noreferrer" target="_blank">Howard Leight Impact Sport earmuffs<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Home Depot</span></p>
           </li>
-          <li id="respirator">
+          <li id="respirator" data-band="under-50">
             <h3>A mask for sanding dust</h3>
+            <p class="band-label">Estimated band: Under $50</p>
             <p>For ordinary wood sanding, look for a NIOSH-approved N95, or a reusable half-mask with P100 filters. The seal around the nose matters more than the logo. If you smell dust in the mask, it is leaking. A reusable mask with P100 filters is the shop version of this idea. It is for particles. It is not a reason to sand unknown paint, and it does not replace letting the dust leave the room.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.homedepot.com/p/3M-6297-P100-Mold-and-Lead-Paint-Removal-Reusable-Respirator-6297PA1-A/202078789" data-product="ww-respirator" rel="sponsored nofollow noopener noreferrer" target="_blank">3M 6297 reusable respirator with P100 filters<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Home Depot</span></p>
           </li>
-          <li>
+          <li data-band="under-50">
             <h3>Tape measure</h3>
+            <p class="band-label">Estimated band: Under $50</p>
             <p>A 16-foot tape covers boards, shelves, and the inside of a car when you are deciding whether the lumber fits. The hook should slide a little; that slack is how the same tape measures inside and outside edges. Replace a tape whose hook is bent. A bent hook is a crooked project you cannot see yet.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.homedepot.com/p/Stanley-16-ft-PowerLock-Tape-Measure-33-116L/100654911" data-product="ww-tape" rel="sponsored nofollow noopener noreferrer" target="_blank">Stanley 16 ft. PowerLock tape measure<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Home Depot</span></p>
           </li>
-          <li>
+          <li data-band="under-50">
             <h3>Combination square</h3>
+            <p class="band-label">Estimated band: Under $50</p>
             <p>This is the tool that tells you an edge is 90 degrees and lets you mark a line parallel to that edge. A 12-inch blade is the useful everyday size. Check a new square against a factory edge you trust, and check it again if you drop it. Layout knives and pencils are cheap; a pencil is enough until you care about a line thinner than the lead.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.homedepot.com/p/Empire-12-in-Combination-Square-E250/100356502" data-product="ww-square" rel="sponsored nofollow noopener noreferrer" target="_blank">Empire 12 in. combination square<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Home Depot</span></p>
           </li>
-          <li>
+          <li data-band="50-150">
             <h3>Drill/driver</h3>
+            <p class="band-label">Estimated band: $50–$150</p>
             <p>A compact cordless drill with a half-inch chuck, a clutch, and a charger. One battery gets you through a small project; a second battery is the first upgrade, not a second drill. Use the clutch when driving screws so you don’t bury the head or snap the screw. Buy a small set of drill bits and driver bits if the kit does not include them. The kit linked here is one current compact 20-volt example that includes bits.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.homedepot.com/p/DEWALT-ATOMIC-20V-Lithium-Ion-Cordless-Compact-1-2-in-Drill-Driver-Kit-with-30-Driving-Bit-Set-2Ah-Battery-and-Charger-DCD794D1WDF30SE/332328182" data-product="ww-drill" rel="sponsored nofollow noopener noreferrer" target="_blank">DEWALT ATOMIC 20V compact drill/driver kit<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Home Depot</span></p>
           </li>
-          <li>
+          <li data-band="150-500">
             <h3>Circular saw</h3>
+            <p class="band-label">Estimated band: $150–$500</p>
             <p>A 7-1/4 inch circular saw is the usual first power saw for plywood and lumber. Corded saws don’t fade halfway through a sheet. Look for a guard that snaps back without sticking, a shoe that sits flat, and a blade meant for the material. For a straight cut in plywood, clamp a straight board as a fence and run the saw’s shoe against it. Support both sides of the cut so the offcut doesn’t sag and pinch the blade.</p>
             <p>A handsaw is the better tool for one quiet cut in solid wood, and it is the right saw if you cannot make power-tool noise. It does not replace a guided circular saw when you are breaking down sheets.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.homedepot.com/p/DEWALT-15-Amp-7-1-4-in-Lightweight-Circular-Saw-with-Electric-Brake-DWE575SB/203740647" data-product="ww-saw" rel="sponsored nofollow noopener noreferrer" target="_blank">DEWALT 7-1/4 in. circular saw (DWE575SB)<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Home Depot</span></p>
           </li>
-          <li>
+          <li data-band="under-50">
             <h3>Clamps</h3>
+            <p class="band-label">Estimated band: Under $50</p>
             <p>Two clamps with at least 12 inches of opening will hold a cutting board, a small box, or a fence while you screw it down. One-handed clamps are the ones you can place while the other hand holds the wood. Buy them in pairs. Longer bar clamps are the next purchase, when you glue up a panel wider than these can reach. Spring clamps are useful and cheap; they are not a substitute for the pair that can pull a joint closed.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.irwintools.com/product/irht83500/quick-grip-12-hybrid-clamp" data-product="ww-clamp" rel="sponsored nofollow noopener noreferrer" target="_blank">IRWIN Quick-Grip 12 in. hybrid clamp<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">IRWIN</span></p>
           </li>
-          <li>
+          <li data-band="50-150">
             <h3>Random-orbit sander</h3>
+            <p class="band-label">Estimated band: $50–$150</p>
             <p>A 5-inch random-orbit sander with a dust port and a way to change speed. Hook-and-loop discs in 80, 120, and 180 grit cover a first project: 80 to level, 120 to remove the scratches, 180 before a finish. The bag on the tool catches some dust. A shop vacuum on the port catches more. Let the sander’s weight do the work. Pressing harder sands swirls into the wood and wears the disc out.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.homedepot.com/p/DEWALT-3-Amp-Corded-5-in-Variable-Speed-Random-Orbital-Sander-DWE6423/311528803" data-product="ww-sander" rel="sponsored nofollow noopener noreferrer" target="_blank">DEWALT 5 in. random orbit sander (DWE6423)<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Home Depot</span></p>
           </li>
-          <li>
+          <li data-band="under-50">
             <h3>Wood glue</h3>
+            <p class="band-label">Estimated band: Under $50</p>
             <p>A yellow PVA wood glue. Titebond III is the bottle people keep for outdoor work and for cutting boards; the manufacturer rates that formula as waterproof and suitable for indirect food contact. Ordinary indoor furniture does not require the waterproof version, but one bottle that covers both is simpler than two systems. Clamp the joint. Glue is not a filler for a gap you can see.</p>
             <p class="buy"><span class="buy-label">Shop</span> <a href="https://www.homedepot.com/p/Titebond-III-16-oz-Ultimate-Wood-Glue-1414/100522343" data-product="ww-glue" rel="sponsored nofollow noopener noreferrer" target="_blank">Titebond III Ultimate wood glue, 16 oz<span class="sr-only"> (opens in a new tab)</span></a> <span class="retailer">Home Depot</span></p>
           </li>
@@ -186,6 +215,8 @@
         <p>A table saw is the right next saw when you are ripping solid wood often and you have the space to stand beside it with the board supported. When you do shop for one, look for a riving knife, a guard you can actually use, and a push stick that lives on the saw, not in a drawer. It is a poor first purchase if you are still learning to measure.</p>
         <p>Also later: a thickness planer, a router, a pocket-hole jig, more than two sizes of clamp, and any finish more complicated than a wipe-on oil until you have sanded one project evenly. A sturdy workbench can be two sawhorses and a sheet of plywood for longer than the internet suggests.</p>
         <p>If the project is a cutting board you want to cook on, the <a href="../fishing-and-grilling/#grilling">grilling guide</a> is the other half of that afternoon. If you would rather make an enclosure for a small circuit, the <a href="../electronics-and-3d-printing/">electronics and printing guide</a> picks up from the measuring habits on this page.</p>
+
+                <p><a href="../../community/#topic-woodworking">Example notes for woodworking</a> sit on the community page, labeled as samples.</p>
 
         <h2 id="related">Related guides</h2>
         <ul class="related">

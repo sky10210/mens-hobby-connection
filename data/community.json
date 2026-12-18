@@ -1,0 +1,130 @@
+{
+  "_readme": "Example community notes only. Every post and comment must have example: true. This static file is the data model a later WordPress comment store can mirror: topic, note_type (question, advice, mistake), body, and child comments. Votes are not stored here. See the README for the five-downvote review rule. Do not send mail from this site.",
+  "topics": [
+    { "id": "woodworking", "name": "Woodworking", "guide": "hobbies/woodworking/" },
+    { "id": "electronics", "name": "Electronics and 3D printing", "guide": "hobbies/electronics-and-3d-printing/" },
+    { "id": "golf", "name": "Golf", "guide": "hobbies/golf/" },
+    { "id": "fishing", "name": "Fishing", "guide": "hobbies/fishing-and-grilling/#fishing" },
+    { "id": "grilling", "name": "Grilling", "guide": "hobbies/fishing-and-grilling/#grilling" },
+    { "id": "sketching", "name": "Sketching and miniatures", "guide": "hobbies/visual-art/" }
+  ],
+  "posts": [
+    {
+      "id": "ex-ww-q1",
+      "type": "question",
+      "topic": "woodworking",
+      "title": "Can the first box skip the table saw?",
+      "body": "Example question. I have a drill, a square, and a circular saw. The guide says a table saw can wait. Is a plywood box still a fair first project?",
+      "example": true,
+      "comments": [
+        {
+          "id": "ex-ww-q1-c1",
+          "body": "Example reply. Clamp a straight board as a fence and cut the plywood with the circular saw. Check the corner with the square before the glue sets.",
+          "example": true
+        }
+      ]
+    },
+    {
+      "id": "ex-ww-m1",
+      "type": "mistake",
+      "topic": "woodworking",
+      "title": "I sanded in the living room",
+      "body": "Example confession. The dust was in the sofa for a week. The sander belongs where a window and a mask already live.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-el-a1",
+      "type": "advice",
+      "topic": "electronics",
+      "title": "Heat the pad, then feed the solder",
+      "body": "Example advice. Touch the iron to the pad and the lead together. Feed solder into that joint, not onto the iron, and stop after a second or two.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-el-q1",
+      "type": "question",
+      "topic": "electronics",
+      "title": "Should a first spool be lead-free?",
+      "body": "Example question. The guide says 63/37 is easier and lead-free is the avoid-lead choice. For one practice kit, which argument wins?",
+      "example": true,
+      "comments": [
+        {
+          "id": "ex-el-q1-c1",
+          "body": "Example reply. If you want the easier joint, use leaded rosin-core and wash your hands. If you do not want lead on the bench, use the lead-free spool and give the joint a little more heat.",
+          "example": true
+        }
+      ]
+    },
+    {
+      "id": "ex-golf-m1",
+      "type": "mistake",
+      "topic": "golf",
+      "title": "I bought the launch monitor first",
+      "body": "Example confession. The numbers were precise and the swing was not. A lesson and a net would have told me more than a season of filmed shanks.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-golf-a1",
+      "type": "advice",
+      "topic": "golf",
+      "title": "Book the lesson before the new driver",
+      "body": "Example advice. Hit the range’s loaner clubs once with someone watching your grip. Then decide whether the boxed set’s shafts feel wrong.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-fish-q1",
+      "type": "question",
+      "topic": "fishing",
+      "title": "Is a medium spinning combo enough for a pier?",
+      "body": "Example question. I fish from a freshwater pier, not a boat. The guide points at a medium spinning outfit around six and a half to seven feet. Is that the one to start with?",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-grill-m1",
+      "type": "mistake",
+      "topic": "grilling",
+      "title": "The wire brush left a bristle",
+      "body": "Example confession. I found it on the grate, not in the food, and that was luck. A wooden scraper replaced the brush the same day.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-grill-a1",
+      "type": "advice",
+      "topic": "grilling",
+      "title": "Pile the coals on one side",
+      "body": "Example advice. A two-zone fire gives you a hot side and a cooler side. Take the temperature in the meat. Color is a weak test, especially on chicken.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-art-q1",
+      "type": "question",
+      "topic": "sketching",
+      "title": "Is the heavy sketchbook wasted on pen only?",
+      "body": "Example question. I am not using watercolor yet. The guide says a lighter book is enough for pencil and ink. Should I still carry the Beta?",
+      "example": true,
+      "comments": [
+        {
+          "id": "ex-art-q1-c1",
+          "body": "Example reply. Carry the book you will actually bring. If the wash is a maybe, the heavier paper is the one that survives it. If you know it will stay dry, take the lighter book.",
+          "example": true
+        }
+      ]
+    },
+    {
+      "id": "ex-art-m1",
+      "type": "mistake",
+      "topic": "sketching",
+      "title": "I twisted the figure off the sprue",
+      "body": "Example confession. The sword snapped. Cutters, not fingers, and the primer still has to happen before the pretty colors.",
+      "example": true,
+      "comments": []
+    }
+  ]
+}

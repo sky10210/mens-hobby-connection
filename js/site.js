@@ -39,4 +39,63 @@
     .catch(function () {
       /* The href already in the page is the product URL. */
     });
+
+  var votes = {};
+  var follows = {};
+  try {
+    votes = JSON.parse(localStorage.getItem("mhc-votes") || "{}") || {};
+  } catch (err) {
+    votes = {};
+  }
+  try {
+    follows = JSON.parse(localStorage.getItem("mhc-follows") || "{}") || {};
+  } catch (err) {
+    follows = {};
+  }
+
+  function paintVote(block) {
+    var id = block.getAttribute("data-vote-id");
+    var choice = votes[id] || "";
+    var num = block.querySelector(".vote-num");
+    if (num) num.textContent = String(choice === "up" ? 1 : choice === "down" ? -1 : 0);
+    var buttons = block.querySelectorAll("[data-vote]");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-vote") === choice ? "true" : "false");
+    }
+  }
+
+  var voteBlocks = document.querySelectorAll("[data-vote-id]");
+  for (var v = 0; v < voteBlocks.length; v++) paintVote(voteBlocks[v]);
+
+  document.addEventListener("click", function (event) {
+    var button = event.target.closest ? event.target.closest("[data-vote]") : null;
+    if (!button) return;
+    var block = button.closest("[data-vote-id]");
+    if (!block) return;
+    var id = block.getAttribute("data-vote-id");
+    var dir = button.getAttribute("data-vote");
+    votes[id] = votes[id] === dir ? "" : dir;
+    try {
+      localStorage.setItem("mhc-votes", JSON.stringify(votes));
+    } catch (err) {
+      /* Private mode can refuse storage. The button state still updates. */
+    }
+    paintVote(block);
+  });
+
+  var followBoxes = document.querySelectorAll("[data-follow]");
+  for (var f = 0; f < followBoxes.length; f++) {
+    var box = followBoxes[f];
+    box.checked = Boolean(follows[box.getAttribute("data-follow")]);
+  }
+  document.addEventListener("change", function (event) {
+    var input = event.target;
+    if (!input || !input.matches || !input.matches("[data-follow]")) return;
+    follows[input.getAttribute("data-follow")] = input.checked;
+    try {
+      localStorage.setItem("mhc-follows", JSON.stringify(follows));
+    } catch (err) {
+      /* The checkbox still toggles for this page view. */
+    }
+  });
 })();
