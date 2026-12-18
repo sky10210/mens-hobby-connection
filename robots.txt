@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sky10210.github.io/mens-hobby-connection/sitemap.xml

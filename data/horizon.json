@@ -1,0 +1,31 @@
+{
+  "_readme": "Planned golf-simulator topics. No dates. Add an object to topics, then run node scripts/render-lists.mjs. related is an optional site path (no leading slash) to a guide that already exists.",
+  "topics": [
+    {
+      "id": "overhead-monitors",
+      "title": "Overhead and ceiling-mounted monitors",
+      "dek": "Units that hang above the ball instead of sitting beside it, for bays where floor space in front of the screen is tight.",
+      "related": "guides/launch-monitors/"
+    },
+    {
+      "id": "sim-software",
+      "title": "Simulator software",
+      "dek": "Course libraries and practice ranges that sit on top of the launch monitor, including which ones are a separate subscription."
+    },
+    {
+      "id": "indoor-putting",
+      "title": "Indoor putting",
+      "dek": "A putting turf and a way to read a green when the full swing does not fit in the room."
+    },
+    {
+      "id": "golf-watches",
+      "title": "Golf watches and rangefinders",
+      "dek": "On-course tech for the rounds between simulator sessions. Not a substitute for a launch monitor."
+    },
+    {
+      "id": "swing-cameras",
+      "title": "Swing cameras",
+      "dek": "A camera aimed at the swing, separate from the launch monitor’s ball data, for people who want to see the motion."
+    }
+  ]
+}

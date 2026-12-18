@@ -1,0 +1,306 @@
+{
+  "_readme": "This is the only file of outbound product URLs. Edit a url here, then run node scripts/apply-affiliate-links.mjs so the hrefs in the HTML match. To attach an Amazon Associates tracking id, set partners.amazon.id (for example yoursite-20) and set that product's partner to amazon. Leave the id empty until you have a real one. Do not invent a tag. For Home Depot, Weber, Blick, and other programs that use a wrapped tracking link, paste the full affiliate URL over the product url and leave partner as direct.",
+  "partners": {
+    "amazon": {
+      "label": "Amazon Associates",
+      "param": "tag",
+      "id": ""
+    }
+  },
+  "products": {
+    "ww-glasses": {
+      "name": "3M SecureFit 400 safety glasses, clear anti-fog (SF401AF)",
+      "retailer": "Amazon",
+      "partner": "amazon",
+      "url": "https://www.amazon.com/dp/B00ODP9LLW",
+      "budget": "under-50"
+    },
+    "ww-hearing": {
+      "name": "Howard Leight Impact Sport earmuffs",
+      "retailer": "Home Depot",
+      "partner": "direct",
+      "url": "https://www.homedepot.com/p/Howard-Leight-Impact-Sport-Sound-Management-Amplification-Electronic-Earmuffs-R-01526/203066876",
+      "budget": "50-150"
+    },
+    "ww-respirator": {
+      "name": "3M 6297 reusable respirator with P100 filters",
+      "retailer": "Home Depot",
+      "partner": "direct",
+      "url": "https://www.homedepot.com/p/3M-6297-P100-Mold-and-Lead-Paint-Removal-Reusable-Respirator-6297PA1-A/202078789",
+      "budget": "under-50"
+    },
+    "ww-tape": {
+      "name": "Stanley 16 ft. PowerLock tape measure",
+      "retailer": "Home Depot",
+      "partner": "direct",
+      "url": "https://www.homedepot.com/p/Stanley-16-ft-PowerLock-Tape-Measure-33-116L/100654911",
+      "budget": "under-50"
+    },
+    "ww-square": {
+      "name": "Empire 12 in. combination square",
+      "retailer": "Home Depot",
+      "partner": "direct",
+      "url": "https://www.homedepot.com/p/Empire-12-in-Combination-Square-E250/100356502",
+      "budget": "under-50"
+    },
+    "ww-drill": {
+      "name": "DEWALT ATOMIC 20V compact drill/driver kit",
+      "retailer": "Home Depot",
+      "partner": "direct",
+      "url": "https://www.homedepot.com/p/DEWALT-ATOMIC-20V-Lithium-Ion-Cordless-Compact-1-2-in-Drill-Driver-Kit-with-30-Driving-Bit-Set-2Ah-Battery-and-Charger-DCD794D1WDF30SE/332328182",
+      "budget": "50-150"
+    },
+    "ww-saw": {
+      "name": "DEWALT 7-1/4 in. circular saw (DWE575SB)",
+      "retailer": "Home Depot",
+      "partner": "direct",
+      "url": "https://www.homedepot.com/p/DEWALT-15-Amp-7-1-4-in-Lightweight-Circular-Saw-with-Electric-Brake-DWE575SB/203740647",
+      "budget": "150-500"
+    },
+    "ww-sander": {
+      "name": "DEWALT 5 in. random orbit sander (DWE6423)",
+      "retailer": "Home Depot",
+      "partner": "direct",
+      "url": "https://www.homedepot.com/p/DEWALT-3-Amp-Corded-5-in-Variable-Speed-Random-Orbital-Sander-DWE6423/311528803",
+      "budget": "50-150"
+    },
+    "ww-clamp": {
+      "name": "IRWIN Quick-Grip 12 in. hybrid clamp",
+      "retailer": "IRWIN",
+      "partner": "direct",
+      "url": "https://www.irwintools.com/product/irht83500/quick-grip-12-hybrid-clamp",
+      "budget": "under-50"
+    },
+    "ww-glue": {
+      "name": "Titebond III Ultimate wood glue, 16 oz",
+      "retailer": "Home Depot",
+      "partner": "direct",
+      "url": "https://www.homedepot.com/p/Titebond-III-16-oz-Ultimate-Wood-Glue-1414/100522343",
+      "budget": "under-50"
+    },
+    "el-station": {
+      "name": "Hakko FX-888DX soldering station",
+      "retailer": "Hakko USA",
+      "partner": "direct",
+      "url": "https://hakkousa.com/products/fx-888dx.html",
+      "budget": "50-150"
+    },
+    "el-solder": {
+      "name": "SAC305 lead-free solder wire, 0.5 mm, 50 g",
+      "retailer": "Adafruit",
+      "partner": "direct",
+      "url": "https://www.adafruit.com/product/1930",
+      "budget": "under-50"
+    },
+    "el-cutters": {
+      "name": "CHP170 flush diagonal cutters",
+      "retailer": "Adafruit",
+      "partner": "direct",
+      "url": "https://www.adafruit.com/product/152",
+      "budget": "under-50"
+    },
+    "el-meter": {
+      "name": "Klein Tools MM420 digital multimeter",
+      "retailer": "Klein Tools",
+      "partner": "direct",
+      "url": "https://www.kleintools.com/catalog/multimeters/digital-multimeter-auto-ranging-600v-0",
+      "budget": "50-150"
+    },
+    "el-breadboard": {
+      "name": "Half-size breadboard, 400 tie points",
+      "retailer": "Adafruit",
+      "partner": "direct",
+      "url": "https://www.adafruit.com/product/64",
+      "budget": "under-50"
+    },
+    "el-jumpers": {
+      "name": "Premium male-to-male jumper wires",
+      "retailer": "Adafruit",
+      "partner": "direct",
+      "url": "https://www.adafruit.com/product/1957",
+      "budget": "under-50"
+    },
+    "print-a1": {
+      "name": "Bambu Lab A1 mini 3D printer",
+      "retailer": "Bambu Lab",
+      "partner": "direct",
+      "url": "https://us.store.bambulab.com/products/a1-mini",
+      "budget": "150-500"
+    },
+    "print-prusa": {
+      "name": "Original Prusa MK4S 3D printer",
+      "retailer": "Prusa",
+      "partner": "direct",
+      "url": "https://www.prusa3d.com/en/product/original-prusa-mk4s/",
+      "budget": "500-plus"
+    },
+    "print-pla": {
+      "name": "Bambu Lab PLA Basic filament",
+      "retailer": "Bambu Lab",
+      "partner": "direct",
+      "url": "https://us.store.bambulab.com/products/pla-basic-filament",
+      "budget": "under-50"
+    },
+    "print-caliper": {
+      "name": "iGaging 6 in. digital caliper",
+      "retailer": "Woodcraft",
+      "partner": "direct",
+      "url": "https://www.woodcraft.com/products/igaging-6-polycarbonate-digital-caliper",
+      "budget": "under-50"
+    },
+    "golf-set": {
+      "name": "Top Flite 2026 XL complete set",
+      "retailer": "Dick's Sporting Goods",
+      "partner": "direct",
+      "url": "https://www.dickssportinggoods.com/p/top-flite-2026-xl-complete-set-26topugolftfxlcrlgede/26topugolftfxlcrlgede",
+      "budget": "150-500"
+    },
+    "golf-net": {
+      "name": "Spornia SPG-7 golf practice net",
+      "retailer": "Spornia",
+      "partner": "direct",
+      "url": "https://spornia.com/products/spg-7-golf-practice-net",
+      "budget": "150-500"
+    },
+    "golf-monitor": {
+      "name": "Garmin Approach R10 launch monitor",
+      "retailer": "Garmin",
+      "partner": "direct",
+      "url": "https://www.garmin.com/en-US/p/695391/",
+      "budget": "150-500"
+    },
+    "fish-combo": {
+      "name": "Ugly Stik GX2 spinning combo",
+      "retailer": "Ugly Stik",
+      "partner": "direct",
+      "url": "https://www.uglystik.com/products/gx2-spinning-combo-1624485",
+      "budget": "50-150"
+    },
+    "fish-line": {
+      "name": "Berkley Trilene XL monofilament",
+      "retailer": "Berkley",
+      "partner": "direct",
+      "url": "https://www.berkley-fishing.com/products/trilene-xl-monofilament-1285555",
+      "budget": "under-50"
+    },
+    "grill-kettle": {
+      "name": "Weber Original Kettle charcoal grill, 22 in.",
+      "retailer": "Weber",
+      "partner": "direct",
+      "url": "https://amer.weber.com/en-us/products/original-kettle-charcoal-grill-22-black-741001",
+      "budget": "50-150"
+    },
+    "grill-chimney": {
+      "name": "Weber Rapidfire chimney starter",
+      "retailer": "Weber",
+      "partner": "direct",
+      "url": "https://amer.weber.com/en-us/products/rapidfire-chimney-starter-7416",
+      "budget": "under-50"
+    },
+    "grill-thermo": {
+      "name": "ThermoWorks ThermoPop 2 instant-read thermometer",
+      "retailer": "ThermoWorks",
+      "partner": "direct",
+      "url": "https://www.thermoworks.com/products/thermopop-2",
+      "budget": "under-50"
+    },
+    "art-book": {
+      "name": "Stillman & Birn Beta Series softcover sketchbook",
+      "retailer": "Blick Art Materials",
+      "partner": "direct",
+      "url": "https://www.dickblick.com/products/stillman-birn-beta-series-softcover-sketchbooks/",
+      "budget": "under-50"
+    },
+    "art-pen": {
+      "name": "Sakura Pigma Micron sketching set",
+      "retailer": "Blick Art Materials",
+      "partner": "direct",
+      "url": "https://www.dickblick.com/items/sakura-pigma-micron-pens-blick-exclusive-sketching-favorites-set-8-black-assorted-sizes",
+      "budget": "under-50"
+    },
+    "art-wash": {
+      "name": "Winsor & Newton Cotman watercolor pocket set of 12",
+      "retailer": "Blick Art Materials",
+      "partner": "direct",
+      "url": "https://www.dickblick.com/items/winsor-newton-cotman-watercolor-set-pocket-plus-travel-set-of-12/",
+      "budget": "under-50"
+    },
+    "art-brush": {
+      "name": "Princeton Velvetouch synthetic mini brushes",
+      "retailer": "Blick Art Materials",
+      "partner": "direct",
+      "url": "https://www.dickblick.com/products/princeton-velvetouch-synthetic-mini-brushes/",
+      "budget": "under-50"
+    },
+    "art-paint": {
+      "name": "Vallejo Model Color wargame basic set",
+      "retailer": "Blick Art Materials",
+      "partner": "direct",
+      "url": "https://www.dickblick.com/items/vallejo-acrylic-model-paints-set-set-of-8-wargame-basic-set-18-ml/",
+      "budget": "under-50"
+    },
+    "sim-mlm2pro": {
+      "name": "Rapsodo MLM2PRO",
+      "retailer": "Rapsodo",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://rapsodo.com/products/mlm2pro-mobile-launch-monitor-golf-simulator"
+    },
+    "sim-mevo": {
+      "name": "FlightScope Mevo+",
+      "retailer": "FlightScope",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://flightscope.com/products/mevo-plus"
+    },
+    "sim-stpro": {
+      "name": "SkyTrak ST PRO",
+      "retailer": "SkyTrak",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://www.skytrakgolf.com/products/stpro"
+    },
+    "sim-stpro-package": {
+      "name": "SkyTrak ST PRO standard studio package",
+      "retailer": "SkyTrak",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://www.skytrakgolf.com/products/skytrak-st-pro-golf-simulator-standard-studio-package"
+    },
+    "sim-swingbay": {
+      "name": "SkyTrak ST PRO SwingBay package",
+      "retailer": "Rain or Shine Golf",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://rainorshinegolf.com/products/skytrak-st-pro-swingbay-golf-simulator-package"
+    },
+    "sim-carls": {
+      "name": "Carl's Place DIY enclosure kit with impact screen",
+      "retailer": "Carl's Place",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://shop.carlofet.com/diy-golf-simulator-enclosure-kit-with-impact-screen"
+    },
+    "sim-vanish": {
+      "name": "SportScreen Vanish retractable enclosure",
+      "retailer": "The SportScreen",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://thesportscreen.com/products/vanish-series-retractable-golf-enclosure"
+    },
+    "sim-benq": {
+      "name": "BenQ AK700ST short-throw golf projector",
+      "retailer": "BenQ",
+      "partner": "direct",
+      "budget": "500-plus",
+      "url": "https://www.benq.com/en-us/projector/golf/ak700st.html"
+    },
+    "sim-mats": {
+      "name": "Carl's Place hitting mats",
+      "retailer": "Carl's Place",
+      "partner": "direct",
+      "budget": "150-500",
+      "url": "https://shop.carlofet.com/accessories/golf-hitting-mats"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "_readme": "Example community notes only. Every post and comment must have example: true. Votes are not stored here. See the README for the five-downvote review rule. Do not send mail from this site.",
+  "topics": [
+    { "id": "sim-space", "name": "Space and safety", "guide": "guides/home-golf-simulator/" },
+    { "id": "monitors", "name": "Launch monitors", "guide": "guides/launch-monitors/" },
+    { "id": "diy", "name": "DIY builds", "guide": "guides/diy-golf-simulator/" },
+    { "id": "practice", "name": "Nets and practice", "guide": "guides/home-golf-simulator/#buy-first" }
+  ],
+  "posts": [
+    {
+      "id": "ex-sim-q1",
+      "type": "question",
+      "topic": "sim-space",
+      "title": "Is a one-car garage deep enough for a driver?",
+      "body": "Example question. The ceiling clears a driver, but the back wall is close. Should I start with a net and irons, or is that room already a simulator?",
+      "example": true,
+      "comments": [
+        {
+          "id": "ex-sim-q1-c1",
+          "body": "Example reply. Measure the swing and the ball-flight distance the launch monitor’s manual asks for. If a driver cannot finish without hitting the door or the ceiling, the bay is an iron bay until the room changes.",
+          "example": true
+        }
+      ]
+    },
+    {
+      "id": "ex-sim-m1",
+      "type": "mistake",
+      "topic": "sim-space",
+      "title": "I aimed the net at the garage door window",
+      "body": "Example confession. The first shank never reached the net. The window did. Containment includes the miss, not only the shot you meant.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-mon-q1",
+      "type": "question",
+      "topic": "monitors",
+      "title": "Do I need marked balls for spin numbers?",
+      "body": "Example question. One monitor on the guide is described by its maker as using a marked ball for spin. Another sits beside the ball and does not mention that. Which limit matters indoors?",
+      "example": true,
+      "comments": [
+        {
+          "id": "ex-mon-q1-c1",
+          "body": "Example reply. Read the current ball requirement on the product page. If the unit wants a marked ball for spin, ordinary range balls will not give you that number. Space in front of the screen still matters for a radar unit either way.",
+          "example": true
+        }
+      ]
+    },
+    {
+      "id": "ex-mon-a1",
+      "type": "advice",
+      "topic": "monitors",
+      "title": "Price the membership before the box",
+      "body": "Example advice. Course play on several of these units is a subscription or a software package on top of the hardware. The product page is where that offer lives, and it changes.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-diy-m1",
+      "type": "mistake",
+      "topic": "diy",
+      "title": "The projector sat in the swing path",
+      "body": "Example confession. A short-throw lens was supposed to keep it behind me. I mounted it too far forward. The first wedge was the last day for that lens.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-diy-a1",
+      "type": "advice",
+      "topic": "diy",
+      "title": "Buy the screen and the frame as a system",
+      "body": "Example advice. An impact screen without side protection is a target, not a bay. The enclosure, or a net that actually surrounds the ball, is the part that saves the drywall.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-net-a1",
+      "type": "advice",
+      "topic": "practice",
+      "title": "A net is not a simulator yet",
+      "body": "Example advice. Hit into something that can hold a ball before you buy a launch monitor. The numbers are more useful after the swing shows up twice.",
+      "example": true,
+      "comments": []
+    },
+    {
+      "id": "ex-net-q1",
+      "type": "question",
+      "topic": "practice",
+      "title": "Will a thin mat on concrete bother my wrists?",
+      "body": "Example question. The garage floor is concrete. I was going to put any turf over it. The guide is wary of that. What should I look for instead?",
+      "example": true,
+      "comments": [
+        {
+          "id": "ex-net-q1-c1",
+          "body": "Example reply. Look for a mat with a real hitting strip or enough depth that the club can slide through. Carpet on concrete is how people pick up an elbow injury. The mat page on the DIY guide is the checklist.",
+          "example": true
+        }
+      ]
+    }
+  ]
+}
